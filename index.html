@@ -3,52 +3,107 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bilhold – Møller Bil Trondheim</title>
+<title>Bilhold | Møller Bil Trondheim</title>
 
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  background: #102a43;
-  color: white;
-  font-family: Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f7fb;
+  color: #102a43;
+}
+
+.screen {
+  width: 100%;
+  min-height: 100vh;
+  padding: 4vh 5vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* TOPP */
+header {
   text-align: center;
 }
 
-main {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  box-sizing: border-box;
-  padding: 30px;
+.label {
+  color: #087eaa;
+  font-size: clamp(15px, 1.3vw, 24px);
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 12px;
 }
 
-h1 { font-size: clamp(40px, 5vw, 90px); }
-p { font-size: clamp(20px, 2vw, 36px); }
+h1 {
+  font-size: clamp(30px, 3.5vw, 68px);
+  margin: 0 0 15px;
+  font-weight: 800;
+}
 
-img {
-  width: 260px;
-  max-width: 60vw;
+.intro {
+  font-size: clamp(17px, 1.45vw, 28px);
+  line-height: 1.4;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* TO VALG */
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3vw;
+  width: 100%;
+  max-width: 1500px;
+  margin: 25px auto;
+}
+
+.card {
   background: white;
-  padding: 20px;
-  border-radius: 15px;
+  border-radius: 24px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(16,42,67,0.10);
+  border: 2px solid #e4edf5;
 }
-</style>
-</head>
 
-<body>
-<main>
-  <h1>Gjør bilholdet enklere!</h1>
-  <p>Last ned Bilhold-appen</p>
+.card h2 {
+  font-size: clamp(22px, 2vw, 38px);
+  margin: 0 0 10px;
+}
 
-  <img class="qr" src="qrcode-frontpage-Di9JJoG2.svg"
-     alt="QR-kode til Bilhold-appen">
-  <img class="qr" src="booking-qr.png..png"
-     alt="QR-kode for verkstedbestilling">
+.card p {
+  font-size: clamp(16px, 1.35vw, 25px);
+  line-height: 1.4;
+  margin: 10px 0;
+}
 
-  <p>Skann QR-koden med mobilen</p>
-  <p>Møller Bil Trondheim</p>
-</main>
-</body>
-</html>
+.qr {
+  display: block;
+  width: min(16vw, 270px);
+  height: min(16vw, 270px);
+  object-fit: contain;
+  margin: 20px auto;
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+}
+
+.badge {
+  display: inline-block;
+  background: #e5f5fb;
+  color: #075d83;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-size: clamp(15px, 1.2vw, 22px);
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  color: #456176;
+  font-size: clamp
